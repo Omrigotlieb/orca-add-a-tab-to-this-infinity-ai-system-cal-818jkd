@@ -1,0 +1,15 @@
+{
+  "name": "infinity-ai-tabs",
+  "version": "1.0.0",
+  "description": "Infinity AI system with tab navigation",
+  "type": "module",
+  "scripts": {
+    "test": "node --test dist/*.test.js",
+    "build": "tsc",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "typescript": "^5.9.3"
+  }
+}
